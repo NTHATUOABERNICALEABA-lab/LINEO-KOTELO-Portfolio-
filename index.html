@@ -1,4 +1,367 @@
 <!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lineo Kotelo | Influencer Agency</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+<h1>LINEO KOTELO</h1>
+</div>
+
+<!-- SUCCESS POPUP -->
+<div class="success-popup" id="popup">
+Booking Request Sent Successfully
+</div>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="slider">
+<img id="slide" src="lineo1.jpg" alt="Lineo Kotelo">
+</div>
+
+<h1>Lineo Kotelo</h1>
+
+<p>
+Influencer • Model • Brand Ambassador • Promoter
+</p>
+
+<!-- LIVE STATS -->
+<p class="stats">
+Facebook: <span id="fb">0</span> |
+Backup: <span id="backup">0</span> |
+TikTok: <span id="tt">0</span>
+</p>
+
+<a class="btn" href="#book">
+Book Now
+</a>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-card">
+
+<h2>Contact Lineo</h2>
+
+<div class="contact-box">
+
+<a href="tel:57452869"
+class="contact-btn call">
+📞 Call
+</a>
+
+<a href="https://wa.me/26656514071"
+target="_blank"
+class="contact-btn whatsapp">
+💬 WhatsApp
+</a>
+
+<a href="mailto:kotelolineo91@gmail.com"
+class="contact-btn email">
+📧 Email
+</a>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section>
+
+<h2>Services</h2>
+
+<div class="grid">
+
+<div class="card">
+Page Promotion
+</div>
+
+<div class="card">
+Photo Advertising
+</div>
+
+<div class="card">
+Video Promotion
+</div>
+
+<div class="card">
+On-location Vlogs
+</div>
+
+</div>
+
+</section>
+
+<!-- PRICING -->
+<section>
+
+<h2>Pricing Packages</h2>
+
+<div class="grid">
+
+<!-- PAGE PROMOTION -->
+<div class="card">
+
+<h3>Page Promotion</h3>
+
+<p>
+250 Followers — <b>R150</b>
+</p>
+
+<p>
+500 Followers — <b>R300</b>
+</p>
+
+<p>
+1000 Followers — <b>R550</b>
+</p>
+
+</div>
+
+<!-- PHOTO ADS -->
+<div class="card">
+
+<h3>Photo Ads</h3>
+
+<p>
+5 Days — <b>R200</b>
+</p>
+
+<p>
+20 Days — <b>R600</b>
+</p>
+
+<p>
+Daily Promo — <b>R80</b>
+</p>
+
+</div>
+
+<!-- VIDEO PROMO -->
+<div class="card">
+
+<h3>Video Promo</h3>
+
+<p>
+Weekly (3 Videos) — <b>R1200</b>
+</p>
+
+<p>
+Client Video — <b>R200</b>
+</p>
+
+<p>
+Custom Video (1:30) — <b>R400</b>
+</p>
+
+</div>
+
+<!-- ON LOCATION -->
+<div class="card">
+
+<h3>On-location Promo</h3>
+
+<p>
+Maseru Only Promo — <b>R1000</b>
+</p>
+
+<p>
+Maseru Vlog Shoot — <b>R2000</b>
+</p>
+
+<p>
+Outside Maseru Promo — <b>From R1500</b>
+</p>
+
+<p>
+Outside Maseru Vlog Shoot — <b>From R2500</b>
+</p>
+
+<small>
+*Travel fees may apply depending on location.
+</small>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CLIENT REVIEWS -->
+<section>
+
+<h2>Client Reviews</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"Very professional and fast delivery."
+</p>
+
+<b>
+- Thabo
+</b>
+
+</div>
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"My business gained more customers."
+</p>
+
+<b>
+- Mpho
+</b>
+
+</div>
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"The promo videos looked premium."
+</p>
+
+<b>
+- Neo
+</b>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BOOKING -->
+<section id="book">
+
+<h2>Book Lineo Kotelo</h2>
+
+<form id="bookingForm">
+
+<!-- NAME -->
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required
+>
+
+<!-- SERVICE -->
+<select id="service">
+
+<option>
+Page Promotion (250 Followers)
+</option>
+
+<option>
+Page Promotion (500 Followers)
+</option>
+
+<option>
+Page Promotion (1000 Followers)
+</option>
+
+<option>
+Photo Ads (5 Days)
+</option>
+
+<option>
+Photo Ads (20 Days)
+</option>
+
+<option>
+Video Promo
+</option>
+
+<option>
+Custom Video
+</option>
+
+<option>
+On-location Vlog
+</option>
+
+<option>
+On-location Vlog
+</option>
+
+<option>
+Travel Shoot
+</option>
+</select>
+
+<!-- LIVE PRICE -->
+<p id="priceDisplay">
+Price: <b>R150</b>
+</p>
+
+<!-- DATE -->
+<input
+type="date"
+id="date"
+required
+>
+
+<!-- CONTACT METHOD -->
+<select id="contactMethod">
+
+<option value="whatsapp">
+WhatsApp
+</option>
+
+<option value="call">
+Call
+</option>
+
+<option value="email">
+Email
+</option>
+
+</select>
+
+<!-- SUBMIT -->
+<button type="submit">
+Send Booking
+</button>
+
+</form>
+
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/26656514071"
+class="floating-whatsapp">
+
+💬
+
+</a>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html><!DOCTYPE html>
 <html>
 <head>
 <title>Lineo Kotelo | Influencer Agency</title>
@@ -81,15 +444,25 @@ Facebook: 154K+ | Backup: 61K+ | TikTok: 30K+
 <p>Client Video — <b>R200</b></p>
 <p>Custom Video (1:30) — <b>R400</b></p>
 </div>
-
+<!-- ON LOCATION -->
 <div class="card">
-  <h3>On-location Promo</h3>
-  <p>Maseru Only Promo — R1000</p>
-  <p>Maseru Vlog Shoot — R2000</p>
-  <p>Outside Maseru Promo — From R1500</p>
-  <p>Outside Maseru Vlog Shoot — From R2500</p>
+
+<h3>On-location Services</h3>
+
+<p>
+Vlog Shoot — <b>R2000</b>
+</p>
+
+<p>
+Travel Shoot — <b>From R2500</b>
+</p>
+
+<small>
+*Travel fees may apply depending on location.
+</small>
+
 </div>
-<small>*Travel fees may apply depending on location.</small>
+
 </div>
 </section>
 
