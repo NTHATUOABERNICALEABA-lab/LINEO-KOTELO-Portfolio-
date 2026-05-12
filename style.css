@@ -7,7 +7,6 @@ text-align:center;
 overflow-x:hidden;
 }
 
-/* LOADER */
 #loader{
 position:fixed;
 width:100%;
@@ -21,7 +20,6 @@ font-size:30px;
 color:#ff0055;
 }
 
-/* HERO */
 .hero{
 padding:30px 20px;
 background:
@@ -79,7 +77,6 @@ transition:0.3s;
 transform:scale(1.05);
 }
 
-/* GRID */
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
@@ -87,7 +84,6 @@ gap:15px;
 padding:20px;
 }
 
-/* CARDS */
 .card{
 background:rgba(255,255,255,0.05);
 backdrop-filter:blur(10px);
@@ -103,7 +99,6 @@ transform:translateY(-5px);
 background:rgba(255,255,255,0.08);
 }
 
-/* CONTACT */
 .contact-card{
 padding:40px 20px;
 background:#111;
@@ -141,7 +136,6 @@ background:#25D366;
 background:#ff0055;
 }
 
-/* FORM */
 form{
 display:flex;
 flex-direction:column;
@@ -174,14 +168,12 @@ button:hover{
 transform:scale(1.03);
 }
 
-/* PRICE */
 #priceDisplay{
 font-size:20px;
 font-weight:bold;
 color:#ff0055;
 }
 
-/* POPUP */
 .success-popup{
 position:fixed;
 top:20px;
@@ -195,7 +187,6 @@ display:none;
 z-index:999;
 }
 
-/* FLOATING WHATSAPP */
 .floating-whatsapp{
 position:fixed;
 bottom:20px;
@@ -214,14 +205,12 @@ box-shadow:0 4px 10px rgba(0,0,0,0.4);
 z-index:999;
 }
 
-/* SMALL TEXT */
 small{
 display:block;
 margin-top:10px;
 color:#999;
 }
 
-/* SECTION */
 section{
 padding:40px 15px;
 }

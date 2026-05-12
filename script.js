@@ -74,10 +74,12 @@ let priceMap = {
 "Photo Ads (5 Days)": "R200",
 "Photo Ads (20 Days)": "R600",
 
-"Video Promo": "R1200",
-"Custom Video": "R400",
-"On-location Vlog": "R2000",
+"Brand Promotion": "R1200",
+"Custom Promotion": "R400",
+
+"Photoshoot": "R2000",
 "Travel Shoot": "From R2500"
+
 };
 
 let serviceSelect =
@@ -138,7 +140,6 @@ Date: ${date}`;
 let encoded =
 encodeURIComponent(message);
 
-// POPUP
 let popup =
 document.getElementById("popup");
 
